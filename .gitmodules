@@ -1,0 +1,3 @@
+[submodule "lab"]
+	path = lab
+	url = git@github.com:dariusgalisUVT/CIS_2025.git
